@@ -17,3 +17,7 @@ Copy link to a notebook and open it in https://colab.research.google.com/. Then,
 | [Plot Collocations Pair](Plot_collocations_pair.ipynb) | Plots the log ratio of frequencies of words collocated with a user-specified pair of words (e.g., 'he' vs 'she'). It helps visualize which words are more likely to appear with one word over the other in a given text corpus. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/paskn/tools-as-notebooks/blob/main/Plot_collocations_pair.ipynb) |
 | [Correspondence Analysis](Correspondence_analysis.ipynb) | Performs Correspondence Analysis (CA) on a text corpus to visualize relationships between documents and terms. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/paskn/tools-as-notebooks/blob/main/Correspondence_analysis.ipynb) |
 | [Zeeschuimer NDJSON → CSV](zeeschuimer_to_csv.ipynb) | Converts Zeeschuimer `.ndjson` exports into a slim `.csv` with item ID, post URL, and source platform. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/paskn/tools-as-notebooks/blob/main/zeeschuimer_to_csv.ipynb) |
+
+# more tools
+- https://github.com/jason-chao/dm-gadgets
+- https://github.com/bumatic/colab-notebooks-as-tools/
