@@ -21,3 +21,7 @@ Copy link to a notebook and open it in https://colab.research.google.com/. Then,
 # more tools
 - https://github.com/jason-chao/dm-gadgets
 - https://github.com/bumatic/colab-notebooks-as-tools/
+
+# why?
+
+Richard Rogers. Digital Methods https://doi.org/10.7551/mitpress/8718.001.0001
